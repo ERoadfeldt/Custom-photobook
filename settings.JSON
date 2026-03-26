@@ -1,0 +1,12 @@
+{
+    "settings": {
+        "colage_length": -1,
+        "display_mode": "random",
+        "text_mode": "random",
+        "movement_mode": "automatic",
+        "music_active": false,
+        "music_mode": "looping",
+        "single_track": "example_upbeat",
+        "specific_event": "pets"
+    }
+}

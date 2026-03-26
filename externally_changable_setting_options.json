@@ -1,0 +1,12 @@
+{
+    "settings_track_list": [
+        "example_calm",
+        "example_upbeat"
+    ],
+    "event_list": [
+        "all",
+        "the big trip",
+        "pets"
+    ],
+    "Menu_text": "My family photobook!"
+}

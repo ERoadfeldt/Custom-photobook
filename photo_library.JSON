@@ -1,0 +1,56 @@
+{
+    "photo1": {
+        "img_location": "pictures/pets/gettyimages-1826711133-612x612.png",
+        "special_note": "",
+        "event": "pets",
+        "display_text": 0
+    },
+    "photo2": {
+        "img_location": "pictures/pets/gettyimages-902035988-612x612.png",
+        "special_note": "",
+        "event": "pets",
+        "display_text": 0
+    },
+    "photo3": {
+        "img_location": "pictures/pets/istockphoto-1054778640-1024x1024.png",
+        "special_note": "",
+        "event": "pets",
+        "display_text": 0
+    },
+    "photo4": {
+        "img_location": "pictures/pets/istockphoto-1442106290-1024x1024.png",
+        "special_note": "",
+        "event": "pets",
+        "display_text": 0
+    },
+    "photo5": {
+        "img_location": "pictures/the big trip/30sec_Expedia_Fiji_16x9_2398fps_GENERIC_20251114.png",
+        "special_note": "",
+        "event": "the big trip",
+        "display_text": 0
+    },
+    "photo6": {
+        "img_location": "pictures/the big trip/7th_Avenue_in_Ybor_City,_Tampa,_Florida,_on_16_January_2025.png",
+        "special_note": "",
+        "event": "the big trip",
+        "display_text": 0
+    },
+    "photo7": {
+        "img_location": "pictures/the big trip/gettyimages-2185085922-612x612.png",
+        "special_note": "",
+        "event": "the big trip",
+        "display_text": 0
+    },
+    "photo8": {
+        "img_location": "pictures/the big trip/some-general-touristy-street-photos-too-generic-cringe-v0-j37665cxoh1a1.webp",
+        "special_note": "",
+        "event": "the big trip",
+        "display_text": 0
+    },
+    "photo9": {
+        "img_location": "pictures/the big trip/Travel-Program-Email-Cover-Italy-Generic-1.png",
+        "special_note": "",
+        "event": "the big trip",
+        "display_text": 0
+    }
+}
